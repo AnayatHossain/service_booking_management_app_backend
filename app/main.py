@@ -6,6 +6,11 @@ from starlette.exceptions import HTTPException as StarletteHTTPException
 from starlette.middleware.base import BaseHTTPMiddleware
 from starlette.responses import Response
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 from app.core.config import settings
 from app.core.database import connect_to_mongo, close_mongo_connection
 from app.core.rate_limit import RateLimiterMiddleware
